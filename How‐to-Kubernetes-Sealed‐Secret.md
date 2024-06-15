@@ -63,9 +63,7 @@ You can ensure that the relevant Pod is running as expected by executing the fol
 
 `# kubectl get pods -n kube-system | grep sealed-secrets-controller`  
 
-# Sealing the Secrets  
-
-## Create Secret  
+# Create Secret  
 
 The code for Kubernetes Secret is given below. Save the code in a file name secrets.yaml.
 ```
