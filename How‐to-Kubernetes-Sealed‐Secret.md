@@ -33,9 +33,12 @@ It works as below:
 - The Sealed Secret controller decrypts the secret using a private key on the target cluster to produce a standard Kubernetes secret.
 - The private key is only available to the Sealed Secrets controller on the cluster, and the public key is available to the developers. This way, only the cluster can decrypt the secrets, and the developers can only encrypt them.
 
-# Install
+# Install  
+Go to [Bitnami Sealed-Secret Release page](https://github.com/bitnami-labs/sealed-secrets/releases) and choose preferred client for your platform.  
+
 ## Client
 `# wget https://github.com/bitnami-labs/sealed-secrets/releases/download/<release-tag>/kubeseal-<version>-linux-amd64.tar.gz`  
+  
 Example: 
 ```
 # wget https://github.com/bitnami-labs/sealed-secrets/releases/download/v0.19.4/kubeseal-0.19.4-linux-amd64.tar.gz
