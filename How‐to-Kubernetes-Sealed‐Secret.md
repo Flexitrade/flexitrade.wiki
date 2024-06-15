@@ -1,5 +1,6 @@
-THIS IS NOT MY WORK! THIS IS ONLY FOR REFERENCE! SOURCE: [foxutech on medium.com](https://foxutech.medium.com/bitnami-sealed-secrets-kubernetes-secret-management-86c746ef0a79)  
-
+THIS IS NOT MY WORK! THIS IS ONLY FOR REFERENCE! PLEASE VISIT HIS SITE AND SUPPORT THE AUTHOR!!! SOURCE: [foxutech on medium.com](https://foxutech.medium.com/bitnami-sealed-secrets-kubernetes-secret-management-86c746ef0a79)  
+  
+# Why Sealed-Secrets?
 Nowadays we are using [GitOps ](https://foxutech.com/category/kubernetes/argocd/)for application deployment and for that we tend to put all the application’s information and configuration on Git, but same time can we do the same with Kubernetes Secrets YAML file on Git? The answer is definitely NO, as the Secret’s file contains just the base64 encoded value of our sensitive information; which can be passwords, keys, certificates, tokens etc.
 
 Following is a sample YAML file for a Secret: –
@@ -20,8 +21,7 @@ And we can easily decode the sensitive information with base64 command like foll
 
 So, definitely we should not store Kubernetes Secrets on Git/any visible systems. There are many different ways to externalize k8s secrets like Hashicorp’s Vault, Azure key vault, external secret operator, Helm Secrets, Secrets Store CSI Driver, Bitnami’s SealedSecret etc. In this blog we are going to explore about Bitnami’s Sealed Secret.
 
-[Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets)
-Sealed Secrets is an open-source Kubernetes controller and a client-side CLI tool from Bitnami that aims to solve the “storing secrets in Git” part of the problem, using asymmetric crypto encryption. Sealed Secrets with an RBAC configuration preventing non-admins from reading secrets is an excellent solution for the entire problem.
+[Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets) is an open-source Kubernetes controller and a client-side CLI tool from Bitnami that aims to solve the “storing secrets in Git” part of the problem, using asymmetric crypto encryption. Sealed Secrets with an RBAC configuration preventing non-admins from reading secrets is an excellent solution for the entire problem.
 
 # How it works  
 ![image](https://github.com/Flexitrade/flexitrade/assets/22559887/c22670b4-7a18-437f-8588-355d9e202bf1)
